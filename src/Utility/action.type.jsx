@@ -1,0 +1,6 @@
+export const Type = {
+  ADD_TO_BAsket: "ADD_TO_BAsket",
+  REMOVE_FROM_BASKET: "REMOVE_FROM_BASKET",
+  SET_USER: "SET_USER",
+  EMPTY_BASKET: "EMPTY_BASKET",
+};
